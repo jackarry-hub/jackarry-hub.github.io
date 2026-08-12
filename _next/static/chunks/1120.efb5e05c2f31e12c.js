@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[1120],{61120:(e,s,a)=>{async function n(e){return{ok:!1,reason:"unavailable",message:"演示数据保存在当前浏览器。"}}a.r(s),a.d(s,{createProjectMilestone:()=>n})}}]);
